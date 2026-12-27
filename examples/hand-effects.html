@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Howden Herald Press: hand effects</title>
+<meta name="description" content="Gallery of hand-made newspaper effects.">
+<link rel="stylesheet" href="../skills/howden-herald-press/assets/css/howden-herald.css">
+<link rel="stylesheet" href="../skills/howden-herald-press/assets/css/howden-effects.css">
+<style>
+.gallery-head{max-width:1180px;margin:0 auto 22px;font-family:var(--hh-text);color:#36342e}
+.gallery-head h1{font:400 clamp(30px,4vw,44px)/1.05 var(--hh-text);letter-spacing:.01em;margin:0 0 .3em}
+.gallery-head p{margin:0;max-width:44em;font-size:17px;line-height:1.3}
+.gallery-head .hh-controls{max-width:none;margin:14px 0 0;justify-content:flex-start}
+.gallery{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:34px 30px}
+.card{margin:0;display:flex;flex-direction:column;gap:10px}
+.card .hh-paper{min-height:0;width:100%}
+.card .hh-article{padding:26px 26px 28px;font-size:17px}
+.card .card-margin .hh-article,.card .hh-paper.card-margin .hh-article{padding-left:104px}
+.card figcaption{font:15px/1.25 var(--hh-text);color:#3d3b35}
+.card figcaption b{display:block;font:400 17px/1.2 var(--hh-text);color:#24221d;margin-bottom:2px}
+.card figcaption small{display:block;color:#6a675e;font-size:13px;margin-top:3px}
+.card-album{padding:22px;border-radius:3px}
+.hh-reroll{font:15px/1 var(--hh-text);padding:9px 14px;border:1px solid #b9b8b1;border-radius:6px;background:#fbfaf6;color:#24221d;cursor:pointer;margin-left:6px}
+.hh-reroll:hover{background:#fff}.hh-reroll:focus-visible{outline:2px solid #55564c;outline-offset:2px}
+.gallery-head .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.gallery-head .tools .hh-controls{margin:0}
+.row{max-width:1180px;margin:0 auto 38px}
+.gallery,.row{overflow-x:clip}  /* tape may reach past a sheet at the screen edge */
+.row h2{font:400 21px/1.2 var(--hh-text);margin:0 0 10px;color:#24221d}
+.row-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
+.row .hh-article{padding:24px 26px 26px;font-size:17px}
+.row .card-margin .hh-article,.row .hh-paper.card-margin .hh-article{padding-left:104px}
+</style>
+</head>
+<body class="hh-desk">
+<header class="gallery-head">
+<h1>Hand Effects</h1>
+<p>What people did to newspapers once they had them: marked them, clipped them, kept them. Every mark is drawn over live text; the words underneath are unchanged and can still be selected and searched.</p>
+<div class="tools"><div class="hh-controls">
+  <span id="hh-ink-label">Ink impression</span>
+  <fieldset aria-labelledby="hh-ink-label">
+    <label><input type="radio" name="hh-ink" value="clean"><span>Clean</span></label>
+    <label><input type="radio" name="hh-ink" value="press" checked><span>Letterpress</span></label>
+    <label><input type="radio" name="hh-ink" value="worn"><span>Worn print</span></label>
+  </fieldset>
+</div>
+<button type="button" class="hh-reroll" onclick="HowdenMarks.reroll()">Draw again</button></div></header>
+<main class="gallery">
+<figure class="card" id="effect-01">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-1" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="highlight">The first press arrived in 1885.</span></p>
+<p>A notice of the day shows <span data-hh-mark="highlight" data-hh-pen="marker-pink">Press No. 407</span> being registered with the <span data-hh-mark="highlight" data-hh-pen="marker-green">Dept. of Records</span> in <span data-hh-mark="highlight" data-hh-pen="marker-orange">1886</span>.</p>
+</article>
+</div>
+<figcaption><b>1. Highlighter</b>Felt-tip marker over a line; yellow, pink, green or orange.<small>Built here, following Rough Notation's highlight.</small></figcaption>
+</figure>
+<figure class="card" id="effect-02">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-2" >
+<article class="hh-article hh-single">
+<p>The editors who started this paper understood the <span data-hh-mark="underline">value of honest local news</span> and took pride in <span data-hh-mark="double-underline" data-hh-pen="red">every edition</span>.</p>
+</article>
+</div>
+<figcaption><b>2. Underline</b>Ballpoint line under a phrase, single or double.<small>Built here, following Rough Notation's underline.</small></figcaption>
+</figure>
+<figure class="card" id="effect-03">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-3" >
+<article class="hh-article hh-single">
+<p>It came by rail in the care of a <span data-hh-mark="circle">“Mr. Fairley”</span> &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>3. Circled in pen</b>A loop drawn round a name, often going round twice.<small>Built here, following Rough Notation's circle.</small></figcaption>
+</figure>
+<figure class="card" id="effect-04">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-4" >
+<article class="hh-article hh-single">
+<p>A notice of the day shows Press <span data-hh-mark="box">No. 407</span> being registered with the Dept. of Records in 1886.</p>
+</article>
+</div>
+<figcaption><b>4. Boxed</b>A rough rectangle round a figure or date.<small>Built here, following Rough Notation's box.</small></figcaption>
+</figure>
+<figure class="card" id="effect-05">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-5" >
+<article class="hh-article hh-single">
+<p>Some of the ones known were A. B. Carter, <span data-hh-mark="strike">R. Mills</span>, Clara Whitfield.</p>
+</article>
+</div>
+<figcaption><b>5. Struck through</b>A single line through words, as a reader correcting a paper.<small>Built here, following Rough Notation's strike-through.</small></figcaption>
+</figure>
+<figure class="card" id="effect-06">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-6" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="cross">Many printers came and went.</span> Some of the ones known were A. B. Carter.</p>
+</article>
+</div>
+<figcaption><b>6. Crossed out</b>An X over a passage.<small>Built here, following Rough Notation's crossed-off.</small></figcaption>
+</figure>
+<figure class="card" id="effect-07">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-7" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="bracket">The editors who started this paper understood the value of honest local news and took pride in every edition.</span></p>
+</article>
+</div>
+<figcaption><b>7. Margin bracket</b>A bracket beside a paragraph worth keeping.<small>Built here, following Rough Notation's bracket.</small></figcaption>
+</figure>
+<figure class="card" id="effect-08">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-8" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="sideline">A notice of the day shows Press No. 407 being registered with the Dept. of Records in 1886.</span></p>
+</article>
+</div>
+<figcaption><b>8. Margin sideline</b>Two quick strokes down the margin.</figcaption>
+</figure>
+<figure class="card" id="effect-09">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-9" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="tick" data-hh-pen="red">The first press arrived in 1885.</span></p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>9. Tick</b>A check mark in the margin beside a line.</figcaption>
+</figure>
+<figure class="card" id="effect-10">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-10" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="star">The first press arrived in 1885.</span></p>
+<p><span data-hh-mark="asterisk">A notice of the day shows Press No. 407 being registered with the Dept. of Records in 1886.</span></p>
+</article>
+</div>
+<figcaption><b>10. Star and asterisk</b>A star for something important, an asterisk for a footnote.</figcaption>
+</figure>
+<figure class="card" id="effect-11">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-11" >
+<article class="hh-article hh-single">
+<p>Some of the ones known were A. B. Carter, R. Mills, <span data-hh-mark="arrow" data-hh-from="left">Clara Whitfield</span>, Edith Marsh.</p>
+</article>
+</div>
+<figcaption><b>11. Arrow</b>An arrow from the margin to a word.</figcaption>
+</figure>
+<figure class="card" id="effect-12">
+<div class="hh-paper card-margin" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-12" >
+<article class="hh-article hh-single">
+<p>A notice of the day shows Press No. 407 being registered with the Dept. of Records in <span data-hh-mark="circle" data-hh-note="check date">1886</span>.</p>
+</article>
+</div>
+<figcaption><b>12. Margin note</b>Handwriting beside the text. Notes are added words: use only words you are given.<small>Built here; handwriting uses the system's script font, letter by letter off the line.</small></figcaption>
+</figure>
+<figure class="card" id="effect-13">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-13" >
+<article class="hh-article hh-single">
+<p><span data-hh-mark="underline" data-hh-pen="grease">The first press arrived in 1885.</span></p>
+<p>A notice of the day shows Press No. 407 being registered with the Dept. of Records in 1886.</p>
+</article>
+</div>
+<figcaption><b>13. Grease pencil</b>An editor's thick red crayon mark.</figcaption>
+</figure>
+<figure class="card" id="effect-14">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-14" data-hh-cut="scissors">
+<article class="hh-article hh-single">
+<p>The first press arrived in 1885.</p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>14. Clipped with scissors</b>Cut out along the column with a few straight snips.</figcaption>
+</figure>
+<figure class="card" id="effect-15">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-15" data-hh-cut="torn" data-hh-seed="torn-card">
+<article class="hh-article hh-single">
+<p>The first press arrived in 1885.</p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>15. Torn out</b>Torn from the page by hand: a whiter, fibrous margin and loose fibres past the edge.</figcaption>
+</figure>
+<figure class="card" id="effect-16">
+<div class="hh-paper hh-aged" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-16" style="--hh-age:1">
+<article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+</article>
+</div>
+<figcaption><b>16. Yellowed newsprint</b>Acid paper browning, darker at the edges, with foxing spots.</figcaption>
+</figure>
+<figure class="card" id="effect-17">
+<div class="hh-paper hh-fold-quarter" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-17" >
+<article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>17. Folded in quarters</b>Creases from being folded to fit a drawer or envelope.</figcaption>
+</figure>
+<figure class="card" id="effect-18">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-18" >
+<i class="hh-stain hh-stain-drip" style="--x:72%;--y:42%;--size:170px"></i><article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>18. Coffee ring</b>A cup set down on the paper, with a drip.</figcaption>
+</figure>
+<figure class="card" id="effect-19">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-19" >
+<i class="hh-water" style="--x:20%;--y:85%;--size:320px"></i><article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>19. Water damage</b>A dried tide line from damp storage.</figcaption>
+</figure>
+<figure class="card" id="effect-20">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-20" >
+<i class="hh-smudge" style="--x:86%;--y:76%;--turn:24deg"></i><i class="hh-hole" style="--x:50%;--y:5%"></i><i class="hh-hole" style="--x:52%;--y:5.6%"></i><article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>20. Thumbprint and pin holes</b>Inky handling and tack holes from a notice board.</figcaption>
+</figure>
+<figure class="card" id="effect-21">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-21" >
+<i class="hh-tape" style="--x:26%;--y:0%;--turn:-8deg"></i><i class="hh-tape hh-tape-old" style="--x:78%;--y:0%;--turn:6deg"></i><article class="hh-article hh-single">
+<p>The first press arrived in 1885.</p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>21. Sticky tape</b>Clear tape across the top; the old kind yellows and goes brittle.</figcaption>
+</figure>
+<figure class="card" id="effect-22">
+<div class="card-album hh-album"><div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-22" data-hh-corners>
+<article class="hh-article hh-single">
+<p>The first press arrived in 1885.</p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div></div>
+<figcaption><b>22. Scrapbook corners</b>Photo corners holding a clipping on an album page.</figcaption>
+</figure>
+<figure class="card" id="effect-23">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-23" >
+<i class="hh-staple" style="--x:7%;--y:3%"></i><i class="hh-clip" style="--x:90%;--y:0%;--turn:4deg"></i><article class="hh-article hh-single">
+<p>The first press arrived in 1885.</p>
+<p>It came by rail in the care of a “Mr. Fairley” &#8212; hence the name on the door.</p>
+</article>
+</div>
+<figcaption><b>23. Staple and paper clip</b>Clipped to a letter or stapled into a file.</figcaption>
+</figure>
+<figure class="card" id="effect-24">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-24" data-hh-dogear="random">
+<article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>24. Dog-eared corner</b>A corner folded down to keep the place.</figcaption>
+</figure>
+<figure class="card" id="effect-25">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-25" >
+<span class="hh-stamp" style="--right:14px;--y:12px">Clipping file</span><article class="hh-article hh-single">
+<p>A notice of the day shows Press No. 407 being registered with the Dept. of Records in 1886.</p>
+<p>Many printers came and went. Some of the ones known were A. B. Carter, R. Mills, Clara Whitfield, Edith Marsh (later Mrs. John Harper), Ida Pine, Rose Kendall.</p>
+</article>
+</div>
+<figcaption><b>25. Date stamp</b>A clipping-file or library stamp. Stamps are added words: only what you are given.</figcaption>
+</figure>
+<figure class="card" id="effect-26">
+<div class="hh-paper" data-hh-ink="press" data-hh-stock="off" data-hh-seed="card-26" >
+<i class="hh-glue" style="--x:32%;--y:48%;--size:190px"></i><article class="hh-article hh-single">
+<p>The editors who started this paper understood the value of honest local news and took pride in every edition.</p>
+<p>The first press arrived in 1885.</p>
+</article>
+</div>
+<figcaption><b>26. Glue showing through</b>Dried paste from mounting the clipping.</figcaption>
+</figure>
+</main>
+<script src="../skills/howden-herald-press/assets/js/howden-herald.js"></script>
+<script src="../skills/howden-herald-press/assets/js/howden-marks.js"></script>
+</body>
+</html>

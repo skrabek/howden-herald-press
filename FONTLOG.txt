@@ -1,0 +1,21 @@
+FONTLOG for Howden Herald Press
+
+This file describes the Howden Herald Serif and Howden Herald Headline fonts.
+
+Basic font information
+----------------------
+Howden Herald Serif is a newspaper text face. Howden Herald Headline is a light
+geometric headline face. Both are drawn from daily news pages printed in 1967 and
+1968, keep the softness of the ink, and were extended in the same style to a full
+character set, with fractions, newspaper ornaments and card suits. They cover English,
+Danish, Dutch, Finnish, French, Italian, Norwegian, Polish, Portuguese and Swedish. Each font has 197 glyphs in one weight.
+
+ChangeLog
+---------
+27 December 2026 (Howden Herald Press) Howden Herald Serif 1.021 and Howden Herald
+Headline 1.031
+- First open release.
+
+Acknowledgements
+----------------
+See AUTHORS.txt.

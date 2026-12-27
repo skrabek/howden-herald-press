@@ -1,0 +1,20 @@
+{
+  "name": "skrabek",
+  "owner": {
+    "name": "Skrabek",
+    "url": "https://projects.skrabek.com"
+  },
+  "metadata": {
+    "description": "Tools and typefaces from projects.skrabek.com"
+  },
+  "plugins": [
+    {
+      "name": "howden-herald-press",
+      "source": "./",
+      "description": "Sets text as a 1960s newspaper story, with the Howden Herald fonts, columns, newsprint and marks made by hand.",
+      "version": "4.0.0",
+      "license": "MIT AND OFL-1.1",
+      "homepage": "https://projects.skrabek.com/howden-herald-press/"
+    }
+  ]
+}
