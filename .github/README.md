@@ -1,10 +1,14 @@
+<div align="center">
+
 # Howden Herald Press
 
 Two typefaces drawn from the daily news of 1968, and everything needed to set a page with them.
 
 **[Try it live](https://projects.skrabek.com/howden-herald-press/)** · [More projects](https://projects.skrabek.com/) · Made by [Skrabek](https://skrabek.com/)
 
-[![Typing a headline on a newspaper page, setting the story in three columns, then wearing the ink](readme/howden-type.gif)](https://projects.skrabek.com/howden-herald-press/)
+<a href="https://projects.skrabek.com/howden-herald-press/"><img src="readme/howden-type.gif" alt="A headline set letter by letter, a story filling three columns, a table of characters, then single letters very large"></a>
+
+</div>
 
 - **Howden Herald Serif** for reading
 - **Howden Herald Headline** for headlines
@@ -35,6 +39,8 @@ There is one weight of each and no italic. Both cover English, Danish, Dutch, Fi
 ## Teach your agent
 
 The skill sets your words as a 1968 newspaper story: columns, headline, paper, ink and marks made by hand.
+
+<img src="readme/howden-clipping.gif" alt="A taped newspaper clipping; a pen underlines two words, circles the year 1886, and a yellow marker runs over a sentence">
 
 In Claude Code:
 
